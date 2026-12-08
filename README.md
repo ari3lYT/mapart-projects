@@ -4,6 +4,8 @@
 
 A self-hosted Mapart Hub for teams building large Minecraft map art, with private project membership and tile assignments.
 
+[Open Mapart Hub](https://d2omg.ru/mapart/)
+
 [![CI](https://github.com/ari3lYT/mapart-projects/actions/workflows/ci.yml/badge.svg)](https://github.com/ari3lYT/mapart-projects/actions/workflows/ci.yml) · [MIT](LICENSE)
 
 ## What it does
